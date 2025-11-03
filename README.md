@@ -1,4 +1,4 @@
-# 🚀 Priyanshu Patil | Interactive Portfolio
+# 🚀 Piyush | Interactive Portfolio
 
 A modern, interactive, and minimal portfolio built with **Next.js**, **React**, and **Tailwind CSS**. This portfolio showcases my projects, skills, and approach to frontend development with a focus on smooth animations, accessibility, and a delightful user experience.
 
@@ -14,20 +14,13 @@ This portfolio is a web-based showcase of my work as a Frontend Developer. It fe
 
 Follow these steps to set up and run the portfolio locally:
 
-### 1. **Clone the Repository**
-
-```bash
-git clone <your-repo-url>
-cd Portfolio
-```
-
-### 2. **Install Dependencies**
+### 1. **Install Dependencies**
 
 ```bash
 npm install
 ```
 
-### 3. **Start the Development Server**
+### 2. **Start the Development Server**
 
 ```bash
 npm run dev
@@ -121,8 +114,8 @@ Portfolio/
 
 Want to collaborate or have a project in mind?  
 Reach out via the [Contact](#contact) section or email me at:  
-**priyanshupatil.dev@gmail.com**
+**saxenapiyush2001@gmail.com**
 
 ---
 
-> _Built and designed by Priyanshu Patil — 2025_
+> _Built and designed by Piyush — 2025_
